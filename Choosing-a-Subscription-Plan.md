@@ -30,6 +30,7 @@ As you can see, each plan offers different amounts of disk space, monthly bandwi
 ## Metered Pricing
 Metered pricing billing varies based on actual usage - this type of subscription plan applies to businesses which require usage billing methods dependent on unit or consumption based pricing models.
 
+## Conclusion
 Additionally, consider the number of people on your team who will need access to email accounts, as well as whether you plan to use subdomains. These factors can also influence which plan is best suited for your needs.
 
 Take some time to review each plan and compare them to your specific needs before making a decision. With a little research, you can find the subscription plan that is right for you.

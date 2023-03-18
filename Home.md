@@ -1,1 +1,1 @@
-Welcome to the using-cascade-tables wiki!
+Welcome to the wiki!
